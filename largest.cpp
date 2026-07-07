@@ -1,23 +1,19 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 
 int main()
 {
-    int n,max=0;
+    int a, b, c;
 
-    cin>>n;
+    cout << "Enter three numbers: ";
+    cin >> a >> b >> c;
 
-    while(n>0)
-    {
-        int digit=n%10;
-
-        if(digit>max)
-            max=digit;
-
-        n=n/10;
-    }
-
-    cout<<max;
+    if (a >= b && a >= c)
+        cout << "Largest number = " << a;
+    else if (b >= a && b >= c)
+        cout << "Largest number = " << b;
+    else
+        cout << "Largest number = " << c;
 
     return 0;
 }
